@@ -15,6 +15,15 @@ Choose **Quick Play** to try a match against computer drivers, or **Create Room*
 
 Multiplayer uses direct browser connections, which may reveal network addresses to other players. Some networks restrict these connections. The winner can choose to use their microphone for three seconds.
 
+## Play on a phone
+
+Open the same link in your browser and turn your phone sideways. Touch controls appear after the wheel stops. You can also turn them on or off in **Controls**. Some browsers offer **Full screen** there.
+
+- Slide your left thumb up on the circle to accelerate, sideways to steer, or down to brake and reverse. Lift to coast.
+- Hold **Chase** to drive toward the ball. Hold **Drift** through a turn for a second and release for nitro.
+- Tap **Fire** for a laser or hold for repeat shots. The number shows your ammo. Collect gold orbs to refill.
+- Use the camera, target and horn icons to change views, follow the ball or honk.
+
 ## Midnight Mayhem
 
 Choose **Garage** to customize your exhaust, horn and victory show. In **Quick Play**, the wheel draws a new rule before each race. Use **Custom Match** or **Create Room** to pick a specific twist or play Straight Up. In wheel matches, eliminated drivers vote on the next round. Hosts can pause the 12-second rematch timer. The King of the Night standings last until you leave the session.

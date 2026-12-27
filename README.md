@@ -15,12 +15,22 @@ Choose **Quick Play** to try a match against computer drivers, or **Create Room*
 
 Multiplayer uses direct browser connections, which may reveal network addresses to other players. Some networks restrict these connections. The winner can choose to use their microphone for three seconds.
 
+## Midnight Mayhem
+
+Choose **Garage** to customize your exhaust, horn and victory show. In **Quick Play**, the wheel draws a new rule before each race. Use **Custom Match** or **Create Room** to pick a specific twist or play Straight Up. In wheel matches, eliminated drivers vote on the next round. Hosts can pause the 12-second rematch timer. The King of the Night standings last until you leave the session.
+
+- **Speed** — Cross the glowing turquoise strips for 35% nitro. Drift through a turn for a second and release the handbrake to boost. Follow close behind another moving car to draft.
+- **Air** — Hot pink ramps launch higher. Use a jump or a laser to knock an incoming shot away from your rim.
+- **Overtime** — After 20 seconds without a basket the music picks up. More pads light at 30, an extra ball drops once at 45 and rims widen at 60. Each score resets the clock.
+- **Showdown** — When only two cars remain, the lights turn red. A winning basket triggers an instant replay. Press Enter to skip.
+
 ## Controls
 
 | Key | Action |
 | --- | --- |
 | W, A, S, D or arrow keys | Drive and steer |
-| Space | Drift |
+| Space | Handbrake drift, release for boost |
+| H | Horn |
 | E or left click | Fire a laser |
 | R | Face the ball |
 | W + R | Chase the ball |

@@ -17,7 +17,9 @@ Multiplayer uses direct browser connections, which may reveal network addresses 
 
 ## Play on a phone
 
-Open the same link in your browser and turn your phone sideways. Touch controls appear after the wheel stops. You can also turn them on or off in **Controls**. Some browsers offer **Full screen** there.
+Open the same link in your browser and turn your phone sideways. The court resizes as the browser bars move or the phone rotates. Touch controls appear after the wheel stops. Tap the menu in the upper right during a match to reach **Controls**, audio, the camera, ball tracking and the horn. You can change the size and opacity of the controls. Your browser remembers those settings.
+
+For more screen space, choose **Full screen** in **Controls** if available. On iPhone, open the game in Safari, tap **Share**, choose **Add to Home Screen**, enable **Open as Web App** if shown, then tap **Add**. Launch Dunk Derby from its icon.
 
 - Slide your left thumb up on the circle to accelerate, sideways to steer, or down to brake and reverse. Lift to coast.
 - Hold **Chase** to drive toward the ball. Hold **Drift** through a turn for a second and release for nitro.
